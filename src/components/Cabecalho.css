@@ -1,0 +1,53 @@
+.cabecalho-principal {
+  background-color: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.cabecalho-conteudo {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.icone-pata {
+  font-size: 1.5rem;
+}
+
+.menu-navegacao {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.link-navegacao {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--cor-texto-suave);
+  padding: 0.4rem 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.link-navegacao:hover {
+  color: var(--cor-primaria);
+}
+
+.link-ativo {
+  color: var(--cor-primaria);
+  border-bottom-color: var(--cor-primaria);
+}
