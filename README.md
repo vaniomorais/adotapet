@@ -1,4 +1,4 @@
-# 🐾 AdotaPet — Plataforma de Adoção Responsável
+# AdotaPet — Plataforma de Adoção Responsável
 
 Aplicação front-end desenvolvida em **React** como projeto de MVP da disciplina de Desenvolvimento Front-end Avançado. O sistema conecta pessoas interessadas em adotar animais resgatados, permitindo filtrar animais por espécie, pesquisar por nome, raça ou cidade, visualizar informações de saúde e enviar uma solicitação de adoção.
 
