@@ -10,8 +10,32 @@ Aplicação front-end desenvolvida em **React** como projeto de MVP da disciplin
 - **Rota 404:** Tratamento amigável para URLs inexistentes.
 - **Design Responsivo:** Interface adaptada para desktop, tablet e dispositivos móveis.
 
-##  Estrutura de Pastas
+## Como executar o projeto
 
+### Pré-requisitos
+- [Node.js](https://nodejs.org/) (versão LTS recomendada)
+- Git
+
+### Instalação e execução
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/vaniomorais/adotapet
+   ```
+2. Acesse a pasta do projeto:
+   ```bash
+   cd adotapet
+   ```
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+4. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+5. Abra no navegador o endereço exibido no terminal (normalmente `http://localhost:5173`).
+
+##  Estrutura de Pastas
 ```text
 src/
 ├── components/   # Componentes reutilizáveis (Cabecalho, CartaoPet, BotaoAcao, AlertaFeedback, DicaFlutuante)
